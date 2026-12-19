@@ -2,3 +2,5 @@ Hello Git!
 
 This is my first Git repository.
 I am learning version control.
+
+I am developing a fire magic feature.
