@@ -1,5 +1,5 @@
 Line 01: Original content.
-Line 02: Modification A - I want to keep this.
+Line 02: Modification A - Version 2.
 Line 03: Original content.
 Line 04: Original content.
 Line 05: Original content.
