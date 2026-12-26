@@ -6,3 +6,4 @@ This is my first Git repository.
 
 
 I am leaning fire-magic and ice-magic.
+This line was added directly on GitHub.
